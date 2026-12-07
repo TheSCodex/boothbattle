@@ -56,7 +56,7 @@ Once shooting mode is activated, you can adjust the shot’s direction and power
 
 1. Clone the repository:  
     ```bash
-    git clone https://github.com/your_username/boothbattle.git
+    git clone https://github.com/thescodex/boothbattle.git
     ```  
 
 2. Install dependencies:  
